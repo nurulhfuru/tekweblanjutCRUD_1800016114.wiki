@@ -32,7 +32,7 @@ CRUD adalah akronim untuk Create, Read, Update, dan Delete. Operasi CRUD adalah 
     ![11 buat file edit data pada folder views](https://user-images.githubusercontent.com/62320918/87674403-ea761480-c7b0-11ea-9bb3-67ad05a2e9d6.JPG)
     ![12 buat file edit data pada folder views](https://user-images.githubusercontent.com/62320918/87674405-eba74180-c7b0-11ea-9c9f-dc93555f6755.JPG)
 
-8.  Buka http://localhost:8080/login, jika kita tidak memasukkan email dan password maka akan muncul pemberitahuan 'Anda belum login'.
+8.  Buka http://localhost:8080/login, jika kita tidak memasukkan email dan password kemudian submit maka akan muncul pemberitahuan 'Anda belum login'.
 
     ![14 jika langsung submit maka akan ada alert kita blm login](https://user-images.githubusercontent.com/62320918/87674407-ec3fd800-c7b0-11ea-987a-c815999b7dab.JPG)
 
