@@ -1,4 +1,4 @@
-CRUD adalah akronim untuk Create, Read, Update, dan Delete. Operasi CRUD adalah memanipulasi data dasar untuk database. Kita akan membuat aplikasi untuk melakukan CRUD data di database. Operasi Read sudah kita buat pada modul sebelumnya dengan menampilkan isi dari tabel user pada database yang telah dibuat.Berikut merupakan langkah-langkah untuk melakukan CRUD data pada database:
+CRUD adalah akronim untuk Create, Read, Update, dan Delete. Operasi CRUD adalah memanipulasi data dasar untuk database. Kita akan membuat aplikasi untuk melakukan CRUD data di database. Operasi Read sudah kita buat pada modul sebelumnya dengan menampilkan isi dari tabel user pada database yang telah dibuat. Berikut merupakan langkah-langkah untuk melakukan CRUD data pada database:
 1.  Buat tabel baru pada database yang sebelumnya telah dibuat dan beri nama tb_data atau sesuai dengan yang diinginkan.
 
     ![1 buat tabel baru, tb data](https://user-images.githubusercontent.com/62320918/87674082-76d40780-c7b0-11ea-8e0f-cd28c996dd21.JPG)
