@@ -1,2 +1,2 @@
-Kita akan membuat aplikasi untuk melakukan CRUD (Create, Read, Update, dan Delete) data di basisdta. Operasi Read sudah kita buat pada modul sebelumnya
-dengan menampilkan isi dari tabel user pada database praktikum.
+CRUD adalah akronim untuk Create, Read, Update, dan Delete. Operasi CRUD adalah memanipulasi data dasar untuk database. Kita akan membuat aplikasi untuk melakukan CRUD data di database. Operasi Read sudah kita buat pada modul sebelumnya dengan menampilkan isi dari tabel user pada database yang telah dibuat. Berikut merupakan langkah-langkah untuk melakukan CRUD data pada database:
+1. 
